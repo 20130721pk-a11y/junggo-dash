@@ -109,7 +109,7 @@ GitHub REST(버전 머리 `X-GitHub-Api-Version: 2022-11-28`):
 | `matchMode` | `"title"`·`"content"` | 글 |
 | `category` | 카테고리 키(`""` = 전체) | 글 |
 | `basicFilter` · `lowestAlert` | 참/거짓 | 참/거짓 |
-| `maxKm` | null(가까운 동네)·3·5·10·20 | 수/null |
+| `maxKm` | null(전국, 기본)·0(가까운 동네)·3·5·10·20 — 앱 0.9.14 | 수/null |
 | `maxAgeDays` | 30·60·90·0(전체) — 앱이 '30 이고 원래 null 이면 null' 규칙 그대로 | 묶음 `cfg` 값(null = 기본 30일) |
 
 웹은 **바꾼 칸만** 보내요(바뀐 게 없으면 저장을 못 눌러요). 결과 화면 '내용까지 보기/제목만'·'보이기/다시 빼기' 줄도 `edit`(`matchMode`·`basicFilter` 한 칸)이에요.

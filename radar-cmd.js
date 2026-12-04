@@ -56,7 +56,8 @@
   const PCT_PRESETS = [10, 15, 20, 30]; // 앱 Judge.PRESETS
   const PCT_MIN = 5, PCT_MAX = 45;
   // 앱 Geo.KM_CHOICES · Periods · Cadence 와 같은 값
-  const KM_CHOICES = [null, 3, 5, 10, 20];
+  // 당근 거리(0.9.14): null = 전국(기본), 0 = 가까운 동네만, 3·5·10·20 = 거리 기준에서 그 km 안 — 앱 SavedSearch.maxKm·WebCmd 와 같게
+  const KM_CHOICES = [null, 0, 3, 5, 10, 20];
   const PERIODS = [30, 60, 90, 0];
   const QUIET_CHOICES = [[1, 7], [0, 7], [23, 7], [0, 8]];
   const FOCUS_HOURS = [1, 2, 3];
@@ -572,6 +573,8 @@
     ['까르띠에', 'cartier'], ['몽블랑', 'montblanc'], ['슈프림', 'supreme'], ['스투시', 'stussy'], ['노스페이스', 'northface'], ['파타고니아', 'patagonia'],
     ['아크테릭스', 'arcteryx'], ['몽클레어', 'moncler'], ['컨버스', 'converse'], ['반스', 'vans'], ['리복', 'reebok'], ['푸마', 'puma'], ['아식스', 'asics'],
     ['살로몬', 'salomon'], ['호카', 'hoka'], ['크록스', 'crocs'], ['라코스테', 'lacoste'], ['레이밴', 'rayban'], ['젠틀몬스터', 'gentlemonster'],
+    // 앱 0.9.22(대표 11/15 '블랙 쇼파'): 제목은 '소파'·'검정'으로 많이 써서 같은 말로 본다
+    ['소파', '쇼파', 'sofa'], ['블랙', '검정', '검정색', '검은', '검은색', 'black'],
   ];
   const M_INDEX = new Map();
   for (const g of M_ALIASES) { const n = g.map(norm); for (const w of n) M_INDEX.set(w, n); }
